@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Sasmita Ojha</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    body {font-family: 'Poppins', sans-serif; color: #333; scroll-behavior: smooth; background: #9ab6e2;}
+    nav {background: linear-gradient(90deg,#7b00ff,#2575fc); box-shadow: 0 4px 8px rgba(0,0,0,0.2);}
+    .nav-link {color: #fff !important; font-weight: 500;}
+    .nav-link:hover {color: #ffd369 !important; text-decoration: underline;}
+    .navbar-brand {font-weight: 800; letter-spacing: 2px;}
+    .hero {min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #4c00ff, #6a65ac); color: #ffffff; text-align: center; padding-top: 100px; position: relative;}
+    .hero img {
+  width: 350px;
+  height: 350px;         /* Force equal height */
+  border-radius: 50%;    /* Perfect circle */
+  object-fit: cover;     /* Crop edges if not square */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: transform 0.5s;
+}
+
+    .hero img:hover {transform: scale(1.1);}
+    .hero h1 {font-size: 3rem; font-weight: 800; animation: fadeIn 1s ease forwards;}
+    .hero h4 {margin-bottom: 20px; font-weight: 400; animation: fadeIn 1.5s ease forwards;}
+    .hero p {max-width: 600px; margin: 20px auto; font-size: 1.1rem; line-height: 1.6; animation: fadeIn 2s ease forwards;}
+    .btn-custom {border-radius: 50px; padding: 12px 35px; font-weight: 600; margin: 5px; transition: 0.4s;}
+    .btn-resume {background: #fff; color: #2575fc;}
+    .btn-resume:hover {background: #ffd369; color: #000;}
+    .btn-hire {background: #2575fc; color: #fff;}
+    .btn-hire:hover {background: #e9d4ff;}
+    @keyframes fadeIn {0% {opacity: 0; transform: translateY(20px);} 100% {opacity: 1; transform: translateY(0);}}
+    .section-title {font-family: 'Montserrat', sans-serif; color: #2575fc; font-weight: 700; margin-bottom: 40px; text-align: center; position: relative;}
+    .section-title::after {content: ''; width: 60px; height: 3px; background: #f1ebf7; display: block; margin: 10px auto 0; border-radius: 2px;}
+    .card {transition: transform 0.3s, box-shadow 0.3s; border: none; border-radius: 15px; background: #fff; box-shadow: 0 6px 20px rgba(0,0,0,0.1);}
+    .card:hover {transform: translateY(-10px); box-shadow: 0 12px 30px rgba(0,0,0,0.2);}
+    .card h3 {color: #451ad2; font-weight: 700;}
+    .card ul {padding-left: 20px;}
+    .card ul li {margin-bottom: 8px;}
+    footer {background: #111; color: #fff; text-align: center; padding: 40px 10px;}
+    .social-icons a {color: #fff; margin: 0 10px; font-size: 24px; transition: 0.3s;}
+    .social-icons a:hover {color: #ffd369;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">Sasmita Ojha</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#edu">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero container">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0 text-md-start">
+        <h1>Sasmita Ojha</h1>
+        <h4>Web & App Designer | UI/UX | MERN Stack Learner</h4>
+        <p class="lead">Adept in project management and problem-solving. Experienced in UI/UX design, web development, and teamwork. Skilled at managing multiple priorities with adaptability and creativity.</p>
+        <a href="Sasmita_Ojha_Resume.pdf" download class="btn btn-light btn-custom text-primary fw-bold">Resume</a>
+        <a href="#contact" class="btn btn-primary btn-custom text-white fw-bold">Hire Me</a>
+        <p class="mt-3"><i class="fas fa-envelope"></i> ojhasasmita87@gmail.com | <i class="fas fa-phone"></i> +91 84550 97964 | Balasore, Odisha, India</p>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="pic01.jpg" alt="Profile" class="img-fluid">
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="edu" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card p-4 text-center h-100">
+            <h3>B.Tech in CSE</h3>
+            <p>Balasore College of Engineering & Technology, Balasore, Odisha</p>
+            <p>CGPA: 8.35</p>
+            <p>Dec 2021 - Apr 2025</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 text-center h-100">
+            <h3>Pre-Degree (+2)</h3>
+            <p>Barasahi P.S. Higher Secondary School, Mayurbhanj, Odisha</p>
+            <p>Percentage: 63%</p>
+            <p>Jun 2019 - Apr 2021</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 text-center h-100">
+            <h3>Secondary School (10th)</h3>
+            <p>D.A.V. Public School, Balasore, Odisha</p>
+            <p>Percentage: 56%</p>
+            <p>2010 - 2019</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="work" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="row g-4 justify-content-center">
+        
+        <!-- UTKALGEEKS -->
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3>UTKALGEEKS</h3>
+            <p><b>Dec 2024 - Feb 2025</b></p>
+            <p>UI & UX Designer cum Graphic Designer | Social Media Manager</p>
+            <ul>
+              <li>Designed college websites, Astrotalk clone & Herbal Life clone.</li>
+              <li>Created advertisements enhancing visual communication.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- InternPe UI/UX -->
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3>INTERNPE</h3>
+            <p><b>Sep 2024 - Oct 2024</b></p>
+            <p>UI & UX Design Intern</p>
+            <ul>
+              <li>Designed email newsletters, shopping site, iOS coffee app, food ordering site.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- DRDO -->
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3>DRDO (Chandipur)</h3>
+            <p><b>Jun 2024 - Jul 2024</b></p>
+            <p>Intern in Campus Area Network Department</p>
+            <ul>
+              <li>Worked on Daily Order Publication System.</li>
+              <li>Collaborated with interns on group projects and presentations.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Octanet -->
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3>OCTANET</h3>
+            <p><b>2023 - 2024</b></p>
+            <p>Web Development Intern</p>
+            <ul>
+              <li>Developed responsive layouts with cross-browser compatibility.</li>
+              <li>Participated in code reviews and frontend design improvements.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- InternPe Python -->
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3>INTERNPE</h3>
+            <p><b>2023 - 2024</b></p>
+            <p>Python Programming Intern</p>
+            <ul>
+              <li>Explored new technologies to streamline processes.</li>
+              <li>Designed, developed, and tested Python code independently.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- InternPe Python Dev -->
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3>INTERNPE</h3>
+            <p><b>2023 - 2024</b></p>
+            <p>Python Development Intern</p>
+            <ul>
+              <li>Executed Python-based games ensuring smooth performance.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- QSpiders -->
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3>QSPIDERS</h3>
+            <p><b>Mar 2025 - Present</b></p>
+            <p>MERN Stack Development</p>
+            <ul>
+              <li>Learning full-stack technologies and building real-life apps.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Skills & Additional Information</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5">
+          <div class="card p-4 h-100">
+            <h3>Technical</h3>
+            <ul>
+              <li>HTML, CSS, JavaScript</li>
+              <li>React.js</li>
+              <li>Python Programming</li>
+              <li>UI/UX Design (Figma, Canva, Adobe Express, Corel Draw)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="card p-4 h-100">
+            <h3>Professional Skills</h3>
+            <ul>
+              <li>Project Management</li>
+              <li>Public Relations</li>
+              <li>Teamwork & Leadership</li>
+              <li>Time Management & Adaptability</li>
+              <li>Effective Communication</li>
+              <li>Critical Thinking</li>
+              <li>Wireframing with Prototypes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-3 justify-content-center">
+        <div class="col-md-5">
+          <div class="card p-4 h-100">
+            <h3>Additional Courses</h3>
+            <ul>
+              <li>UX & UI Beginner</li>
+              <li>C Programming</li>
+              <li>Python Programming</li>
+              <li>Smart English for Professionals</li>
+              <li>Employment Skills & Development</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="card p-4 h-100">
+            <h3>Languages</h3>
+            <ul>
+              <li>English, Hindi, Odia</li>
+              <li>Programming: Python, HTML, CSS, JavaScript</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card p-4 text-center h-100">
+            <h3>Plant Disease Recognition System</h3>
+            <p>(Plantofax) using ML & Data Science</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 text-center h-100">
+            <h3>Netflix Clone</h3>
+            <p>(Eclipsio) using MERN Stack</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 text-center h-100">
+            <h3>Daily Order Publication System</h3>
+            <p>Using HTML, CSS, JavaScript & MongoDB</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <!-- Footer / Contact -->
+<footer id="contact" class="py-5 bg-dark text-white text-center">
+  <div class="container">
+    <h2 class="mb-4">Contact Me</h2>
+    
+    <!-- Social Links -->
+    <div class="social-icons my-3">
+      <a href="https://www.linkedin.com/in/sasmita-ojha-8ba569285/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/yourgithub" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:ojhasasmita87@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="tel:+918455097964"><i class="fas fa-phone"></i></a>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="mt-4 mx-auto" style="max-width: 600px;">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Message</button>
+    </form>
+
+    <p class="mt-4 mb-0">© 2025 Sasmita Ojha. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
